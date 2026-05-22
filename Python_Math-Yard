@@ -89,5 +89,3 @@ if games == 2:
     else:
         print("Game Over")
     print("答えは、{}です。".format(x))
-        
-    
